@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vinod Nerella | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .contact-row {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      margin-top: 10px;
+    }
+    .contact-row a img {
+      width: 32px;
+      height: 32px;
+      transition: transform 0.2s ease;
+    }
+    .contact-row a:hover img {
+      transform: scale(1.2);
+    }
+    :target {
+    scroll-margin-top: 80px; /* Adjust based on your navbar height */
+    }
+
+  </style>
+</head>
+<body class="bg-light">
+
+  <!-- 🔹 Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Vinod Nerella | Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://drive.google.com/file/d/10KkWCzyfcHbhwFBu2knVoDi1ZlQ2gdaV/view?usp=sharing" target="_blank">Resume</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🔹 Main Content -->
+  <div class="container mt-5">
+
+    <h1>Hello, I'm <span class="text-primary">Vinod Nerella</span></h1>
+    <p class="lead">AI/ML Engineer | Data Scientist | Python Developer</p>
+    <hr>
+
+    <h2 id="about">👨‍💼 About Me</h2>
+    <p>I'm a B.Tech graduate passionate about backend development, Python, and data science. I enjoy solving algorithmic challenges and building scalable systems. My interests span AI, machine learning, NLP, and Generative AI, where I explore modern frameworks to create intelligent, real-world solutions through continuous learning and hands-on experimentation.</p>
+    <hr>
+
+    <h2 id="skills">👨‍💻 Skills</h2>
+    <ul>
+      <li><b>Programming Languages:</b> Python, Java</li>
+      <li><b>Web Development:</b> HTML, CSS, Flask</li>
+      <li><b>Databases:</b> SQL, MySQL</li>
+      <li><b>Data Analysis & Visualization:</b> Pandas, NumPy, Matplotlib, Seaborn</li>
+      <li><b>Machine Learning & AI:</b> Scikit-learn, TensorFlow, LangChain, Generative AI, LLMs, Deep Learning, CNN, NLP</li>
+      <li><b>Tools & Technologies:</b> Git/GitHub, Computer Vision</li>
+    </ul>
+    <hr>
+
+    <h2 id="projects">🚀 Projects</h2>
+    <ul>
+      <li>
+        <a href="https://github.com/Nerella-Vinod/All-In-One-Unit-Converter-Using-Python" target="_blank">
+          All-In-One Unit Converter Using Python:
+        </a>
+        <p>Python-based GUI converter using Tkinter. Supports length, weight, temperature, currency (via Frankfurter API), and more.</p>
+      </li>
+      <li>
+        <a href="https://drive.google.com/drive/folders/1t6JOA33EVhl7zMQUQ747jKfIVfFeGL2a?usp=drive_link" target="_blank">
+          RAG-Based Semantic Quote Retrieval and Structured QA:
+        </a>
+        <p>Fine-tuned sentence embedding model in RAG pipeline. Evaluated with RAGAS and deployed via Streamlit for structured Q&A.</p>
+      </li>
+      <li>
+        <a href="https://github.com/Nerella-Vinod/Emotion-Detection-from-Facial-Expressions-using-Deep-Learning" target="_blank">
+          Emotion Detection from Facial Expressions:
+        </a>
+        <p>Deep learning with CNNs for facial emotion recognition. Includes preprocessing, fine-tuning, and real-time deployment.</p>
+      </li>
+      <li>
+        <a href="https://github.com/Nerella-Vinod/Brain-Tumor-Detection-through-Deep-Learning-and-MRI-Imaging" target="_blank">
+          Neuro Detect: Brain Tumor Diagnosis with MRI:
+        </a>
+        <p>Deep learning applied to MRI scans for tumor detection. Achieved ~90% accuracy to assist healthcare professionals.</p>
+      </li>
+    </ul>
+    <hr>
+
+    <h2 id="education">🎓 Education</h2>
+    <ul>
+      <li>B.Tech in CSE-AIML, Malla Reddy University (2021 - 2025) <p>CGPA: 8.56</p></li>
+      <li>Intermediate, Narayana Junior College (2019 - 2021)<p>Percentage: 96.6%</p></li>
+      <li>SSC, Rosa Mystica Convent High School (2018 - 2019)<p>GPA: 8.8</p></li>
+    </ul>
+    <hr>
+
+    <h2 id="certifications">📜 Certifications</h2>
+    <ul>
+      <li><b>An Introduction to Artificial Intelligence - NPTEL</b>  
+        <a href="https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL23CS05S4375378004020185" target="_blank">View Certificate</a>
+      </li>
+      <li><b>Deep Learning - NPTEL</b>  
+        <a href="https://archive.nptel.ac.in/content/noc/NOC24/SEM1/Ecertificates/106/noc24-cs59/Course/NPTEL24CS59S125740161630316182.pdf" target="_blank">View Certificate</a>
+      </li>
+      <li><b>Introduction to Generative AI - Coursera</b>  
+        <a href="https://www.coursera.org/account/accomplishments/verify/385U8VBU2N42" target="_blank">View Certificate</a>
+      </li>
+    </ul>
+    <hr>
+
+    <h2 id="contact">📫 Contact</h2>
+    <div class="contact-row">
+      <a href="mailto:nerellavinod2004@gmail.com" target="_blank">
+        <img src="https://img.icons8.com/color/32/000000/gmail-new.png" alt="Gmail" title="Email">
+      </a>
+      <a href="https://github.com/Nerella-Vinod" target="_blank">
+        <img src="https://img.icons8.com/ios-glyphs/32/000000/github.png" alt="GitHub" title="GitHub">
+      </a>
+      <a href="https://www.linkedin.com/in/vinod-nerella-81ab2a224/" target="_blank">
+        <img src="https://img.icons8.com/ios-filled/32/000000/linkedin.png" alt="LinkedIn" title="LinkedIn">
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
